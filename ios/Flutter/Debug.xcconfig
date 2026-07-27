@@ -1,0 +1,7 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"
+#include "Generated.xcconfig"
+
+// Debug-only Flutter dart defines for Xcode/Simulator launches.
+// These values are intentionally kept out of production Dart logic.
+
+#include? "DeepLink.xcconfig"

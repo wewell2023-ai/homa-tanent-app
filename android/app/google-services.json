@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "619962956522",
+    "project_id": "homai-6e62f",
+    "storage_bucket": "homai-6e62f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619962956522:android:ceb89f09f58830a20d7593",
+        "android_client_info": {
+          "package_name": "com.buildingmanagement.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3AxLIk4bH4vNF-frgNtLC6vLCA5LVxC4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

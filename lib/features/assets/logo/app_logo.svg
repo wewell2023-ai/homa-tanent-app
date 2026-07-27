@@ -1,0 +1,8 @@
+<svg width="220" height="220" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#111827" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55 170V95L90 75V170"/>
+    <path d="M95 170V55L130 35V170"/>
+    <path d="M135 170V95L170 115V170"/>
+    <path d="M90 130H135"/>
+  </g>
+</svg>

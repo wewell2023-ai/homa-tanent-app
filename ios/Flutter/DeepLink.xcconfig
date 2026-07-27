@@ -1,0 +1,2 @@
+// Override INVITE_WEB_HOST for local/development Universal Links when needed.
+INVITE_WEB_HOST=myhoma.ca

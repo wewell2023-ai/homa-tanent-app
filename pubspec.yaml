@@ -1,0 +1,59 @@
+name: building_management_app
+description: Building management SaaS mobile app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  dio: ^5.8.0+1
+  go_router: ^15.1.2
+  freezed_annotation: ^3.0.0
+  json_annotation: ^4.9.0
+  font_awesome_flutter: ^10.8.0
+  flutter_secure_storage: ^9.2.4
+  firebase_core: ^3.13.0
+  firebase_messaging: ^15.2.5
+  flutter_local_notifications: ^18.0.1
+  app_badge_plus: ^1.3.2
+  mobile_scanner: ^7.2.0
+  image_picker: ^1.2.2
+  file_picker: ^8.1.2
+  qr_flutter: ^4.1.0
+  share_plus: ^10.1.4
+  url_launcher: ^6.3.1
+  app_links: ^6.4.0
+  play_install_referrer: ^0.5.0
+  shared_preferences: ^2.5.3
+  connectivity_plus: ^6.1.4
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  flutter_svg: ^2.0.17
+  speech_to_text: ^7.0.0
+  firebase_auth: ^5.7.0
+  google_sign_in: ^7.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.15
+  freezed: ^3.0.6
+  json_serializable: ^6.9.5
+
+flutter:
+  uses-material-design: false
+
+  assets:
+    - lib/features/assets/images/unit.png
+    - lib/features/assets/weather/
+    - lib/features/assets/icons/
+    - lib/features/assets/logo/

@@ -1,0 +1,2 @@
+// Copy to DeepLink.xcconfig and override for local/development Universal Links.
+INVITE_WEB_HOST=myhoma.ca
